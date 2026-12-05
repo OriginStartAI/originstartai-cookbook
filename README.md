@@ -1,5 +1,17 @@
 # OriginStartAI Cookbook
 
+<!-- originstart-community-credit:start -->
+## Join the community · Claim $5 in GPT API credit
+
+[<img src="assets/community-gpt-credit.png" alt="Join the OriginStart community and claim $5 in GPT API credit" width="320">](https://originstartai.com/community?utm_source=github&utm_medium=repo&utm_campaign=community_gpt_credit_20261205&utm_content=originstartai-cookbook_readme)
+
+**[Join Discord or Telegram and claim your code](https://originstartai.com/community?utm_source=github&utm_medium=repo&utm_campaign=community_gpt_credit_20261205&utm_content=originstartai-cookbook_readme)** · [How claiming works](docs/community-gpt-api-credit.md)
+
+Join one official community, request your personal code, then sign in to OriginStart and redeem it. One claim per OriginStart account across Discord and Telegram. The $5 API usage credit is valid for 30 days after redemption; it is not cash or a ChatGPT subscription.
+
+Choose a summarization, support-draft or structured-output recipe and adapt its input to a small test case.
+<!-- originstart-community-credit:end -->
+
 Practical examples for building real product workflows with OriginStartAI.
 
 This cookbook focuses on copyable AI API recipes: summarization, support replies, structured JSON, SEO writing, and lightweight product automation.
@@ -19,7 +31,6 @@ This cookbook focuses on copyable AI API recipes: summarization, support replies
 4. Run one recipe.
 5. Adapt the prompt and payload to your product.
 
-New user bonus: recharge `$5` and get `$5` extra API credits.
 
 ## Recipes
 
